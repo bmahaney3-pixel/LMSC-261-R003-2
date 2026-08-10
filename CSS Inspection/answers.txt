@@ -1,0 +1,9 @@
+//profile.html
+// #0f172a sets the background color of the whole page
+// .title controls the style of the job title ("Engineer")
+// The button turns  #0284c7 when you hover your mouse over it.
+//event.html
+//The border CSS property creates the 2px solid #ec4899 border around the card
+// #ec4899 is pink
+// The font-size property controls how big the heading text is. The value assigned to it is 1.8rem
+// The border-radius property is used inside .event-card to round the edges of the box by 20px
